@@ -55,6 +55,7 @@ The API:
 
 ## Face Authentication Flow Diagram
 
+```text
 User Uploads Two Images
             │
             ▼
@@ -84,6 +85,7 @@ User Uploads Two Images
  - Similarity Score
  - Bounding Boxes
 ```
+
 
 
 ### Run the API
